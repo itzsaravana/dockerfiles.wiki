@@ -8,6 +8,9 @@ docker push mlmaha/mydocker
 docker run -p 8080:8080 tagname 
 
 
+docker build -f Dockerfile -t myapp .
+docker run -p 8080:8080 myapp 
+
 create ec2 instance`
 add inbound rules ssh, http and https in security groups`
 download pem file`
