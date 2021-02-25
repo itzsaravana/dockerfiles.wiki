@@ -5,6 +5,7 @@ docker login
 docker push mlmaha/mydocker
 
 
+docker run -p 8080:8080 tagname 
 
 
 create ec2 instance`
