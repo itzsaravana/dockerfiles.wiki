@@ -11,6 +11,22 @@ docker run -p 8080:8080 tagname
 docker build -f Dockerfile -t myapp .
 docker run -p 8080:8080 myapp 
 
+
+
+sudo docker network ls
+Password:
+NETWORK ID          NAME                DRIVER              SCOPE
+4776ecd9a797        bridge              bridge              local
+78408ffa52fc        host                host                local
+5dbaaa9c16b0        learnds-network     bridge              local
+55a7d16ff13f        none                null                local
+
+
+docker inspect -f '{{range.NetworkSettings.Networks}}{{.IPAddress}}{{end}}' 8a868d306694        
+172.17.0.2
+
+
+
 create ec2 instance`
 add inbound rules ssh, http and https in security groups`
 download pem file`
