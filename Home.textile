@@ -26,8 +26,8 @@ docker inspect -f '{{range.NetworkSettings.Networks}}{{.IPAddress}}{{end}}' 8a86
 172.17.0.2
 
 
-
-create ec2 instance`
+*
+*create ec2 instance`
 add inbound rules ssh, http and https in security groups`
 download pem file`
 go to that path/directory`
